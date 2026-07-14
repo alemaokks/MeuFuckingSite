@@ -39,13 +39,13 @@ def calculadora():
     <!DOCTYPE html>
     <html>
     <head>
-        <title>Calculadora em Python</title>
+        <title>Calculadora em Python putiferos</title>
         <style>
             body {{
                 font-family: Arial;
                 background: #202020;
                 color: white;
-                text-align: center;
+                text-align: cente
                 margin-top: 100px;
             }}
 
